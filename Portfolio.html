@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10242d">
+  <meta name="description" content="Memorable web design and reliable digital experiences.">
+  <title>Lee — Web Designer &amp; Digital Creative</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Portfolio.css?v=49">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand-lockup" href="#home" aria-label="Lee home">
+      <span class="brand-monogram" aria-hidden="true">L</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link is-active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#journal">Journal</a>
+      <a class="nav-link" href="#education">Education</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <a class="talk-button" href="mailto:leeong264@gmail.com,leecarreon0@gmail.com">
+      Let's talk <span aria-hidden="true">→</span>
+    </a>
+  </header>
+
+  <div class="cloud-transition" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-orbit" aria-hidden="true"></div>
+      <div class="hero-floor" aria-hidden="true"></div>
+      <div class="hero-planet" aria-hidden="true"></div>
+
+      <aside class="hero-side hero-side--left" aria-label="Introduction">
+        <p>Turning ideas into<br>meaningful digital<br>experiences</p>
+      </aside>
+
+      <div class="hero-copy">
+        <p class="availability"><span></span> Available for projects <span></span></p>
+        <h1 id="hero-title">Hello, I’m <em>Lee</em></h1>
+        <p class="hero-role">WEB DESIGNER &amp; DIGITAL CREATIVE</p>
+        <div class="hero-actions">
+          <a class="hero-action hero-action--primary" href="#journal">View my work <span aria-hidden="true">→</span></a>
+          <a class="hero-action hero-action--secondary" href="mailto:leeong264@gmail.com,leecarreon0@gmail.com">Let's connect</a>
+        </div>
+      </div>
+
+      <div class="carousel" aria-label="Featured design projects">
+        <div class="carousel-track">
+          <button class="project-card" type="button" data-section="journal" aria-label="Open Journal section" style="--card-image: url('journal.jpg')">
+            <span class="card-shade"></span>
+            <span class="card-section-label">Journal</span>
+          </button>
+          <button class="project-card" type="button" data-section="education" aria-label="Open Education section" style="--card-image: url('education.jpg')">
+            <span class="card-shade"></span>
+            <span class="card-section-label">Education</span>
+          </button>
+          <button class="project-card is-selected" type="button" data-section="about" aria-label="Open About section" aria-current="true" style="--card-image: url('Car.jpg')">
+            <span class="card-shade"></span>
+            <span class="card-section-label">About</span>
+          </button>
+          <button class="project-card" type="button" data-section="skills" aria-label="Open Skills section" style="--card-image: url('skills1.jpg')">
+            <span class="card-shade"></span>
+            <span class="card-section-label">Skills</span>
+          </button>
+          <button class="project-card" type="button" data-section="contact" aria-label="Open Contact section" style="--card-image: url('contact1.jpg')">
+            <span class="card-shade"></span>
+            <span class="card-section-label">Contact</span>
+          </button>
+        </div>
+      </div>
+
+      <button class="carousel-arrow carousel-arrow--prev" type="button" aria-label="Previous project">←</button>
+      <button class="carousel-arrow carousel-arrow--next" type="button" aria-label="Next project">→</button>
+      <div class="carousel-dots" role="group" aria-label="Choose a featured section">
+        <button class="carousel-dot" type="button" aria-label="Show Journal section"></button>
+        <button class="carousel-dot" type="button" aria-label="Show Education section"></button>
+        <button class="carousel-dot is-active" type="button" aria-label="Show About section" aria-current="true"></button>
+        <button class="carousel-dot" type="button" aria-label="Show Skills section"></button>
+        <button class="carousel-dot" type="button" aria-label="Show Contact section"></button>
+      </div>
+      <p class="sr-only" aria-live="polite" id="project-announcement">F</p>
+
+      <img class="hero-signature" src="signature.jpg" alt="Lee’s signature">
+      <div class="hero-services" aria-label="Services">
+        <div class="service-item"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.3a2 2 0 0 0 1.4-3.4 1.6 1.6 0 0 1 1.1-2.7H18a3 3 0 0 0 3-3A9 9 0 0 0 12 3Z"></path><circle cx="7.5" cy="11" r="1"></circle><circle cx="10" cy="7.5" r="1"></circle><circle cx="15" cy="8" r="1"></circle><circle cx="17" cy="12" r="1"></circle></svg></span><p><strong>UI/UX Design</strong><small>Clean · Intuitive · User focused</small></p></div>
+        <div class="service-item"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"></path></svg></span><p><strong>Web development</strong><small>Modern · Responsive · Fast</small></p></div>
+        <div class="service-item"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4m-2-19a7 7 0 0 0-4 12.7c.6.4 1 1.1 1 1.8h6c0-.7.4-1.4 1-1.8A7 7 0 0 0 12 2Z"></path><path d="m10 10 1.3 1.3L14 8.5"></path></svg></span><p><strong>Creative solutions</strong><small>Strategy · Design · Impact</small></p></div>
+      </div>
+    </section>
+
+    <section class="content-section about-section" id="about">
+      <div class="about-layout">
+        <aside class="about-rail" aria-hidden="true"><span class="about-rail-star">✳</span><span>ABOUT ME</span></aside>
+        <div class="about-copy">
+          <p class="about-kicker">Turning ideas into digital experiences</p>
+          <div class="about-title-lockup">
+            <h2 class="about-title">ABOUT <em>ME</em></h2>
+          </div>
+          <p class="about-intro">I’m Mcaulken Lee Ong Carreon, an independent web designer partnering with people who want their brand to mean something. From the first sketch to the final details, I make purposeful work that feels unmistakably yours.</p>
+          <img class="about-copy-signature" src="signature.jpg" alt="Mcaulken Lee Ong Carreon’s signature">
+        </div>
+        <div class="about-extra-panels about-copy-panels">
+          <article class="about-extra-card about-hobbies-card">
+            <h3>HOBBIES</h3>
+            <ul class="about-hobbies-list" aria-label="Hobbies">
+              <li>Programming</li>
+              <li>Designing</li>
+              <li>Gaming</li>
+              <li>Reading</li>
+              <li>Traveling</li>
+            </ul>
+          </article>
+          <article class="about-extra-card about-social-card">
+            <h3>ACCOUNTS</h3>
+            <ul class="about-social-list" aria-label="Social accounts">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+                <span class="about-social-platform">Email</span><span class="about-social-value">Leeong264@gmail.com</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5C17.3 1.3 16.3 1 15 1c-3.5 0-5.5 2.1-5.5 5.8V9H6v4h3.5v8H14Z"></path></svg>
+                <span class="about-social-platform">Facebook</span><span class="about-social-value">Lee Carreon</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8" class="about-social-dot"></circle></svg>
+                <span class="about-social-platform">Instagram</span><span class="about-social-value">yingjun_sioti</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7.2 18-3.8-7.2L3 10l18-7Z"></path><path d="m10 13.8 4.3-4.4"></path></svg>
+                <span class="about-social-platform">Telegram</span><span class="about-social-value">Kenshin (09660297716)</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.5-4.1"></path><path d="M14 3c.6 3.1 2.4 4.8 5.5 5"></path></svg>
+                <span class="about-social-platform">TikTok</span><span class="about-social-value">yingjun_lee</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+        <div class="about-gallery-note">
+          <span>Independent by nature. Intentional by design.</span>
+        </div>
+        <article class="about-profile-card">
+          <img class="about-profile-photo" src="Car.jpg" alt="Mcaulken Lee Ong Carreon">
+          <div class="about-profile-heading">
+            <h3>Mcaulken Lee Ong Carreon</h3>
+            <p>WEB DESIGNER &amp; DIGITAL CREATIVE</p>
+            <span>✦ &nbsp; Independent Designer</span>
+          </div>
+          <ul class="about-profile-tags" aria-label="Areas of work">
+            <li>UI/UX Design</li>
+            <li>Web Development</li>
+            <li>Creative Solutions</li>
+          </ul>
+          <div class="about-info-cards">
+            <article class="about-info-card">
+              <h3>PERSONAL</h3>
+              <dl>
+                <div><dt>Age</dt><dd>20</dd></div>
+                <div><dt>Birthday</dt><dd>June 21, 2006</dd></div>
+                <div><dt>Location</dt><dd>Pag-Asa Bansud Or. Mdo.</dd></div>
+              </dl>
+            </article>
+            <article class="about-info-card">
+              <h3>EDUCATION</h3>
+              <dl>
+                <div><dt>Course</dt><dd>BS Information Technology</dd></div>
+                <div><dt>Year level</dt><dd>3rd Year College Student</dd></div>
+              </dl>
+            </article>
+          </div>
+        </article>
+        <div class="about-gallery" aria-label="Mcaulken Lee Ong Carreon before and after">
+          <figure class="about-frame about-frame--profile">
+            <img src="Atabs.jpg" alt="Mcaulken Lee Ong Carreon before">
+            <figcaption>BEFORE</figcaption>
+          </figure>
+          <span class="about-gallery-arrow" aria-hidden="true">→</span>
+          <figure class="about-frame about-frame--process">
+            <img src="Lee.jpg" alt="Mcaulken Lee Ong Carreon after">
+            <figcaption>AFTER</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section journal-section" id="journal">
+      <div class="journal-heading">
+        <h2>JOURNAL</h2>
+        <p>An immersive collection of moments behind the work.</p>
+      </div>
+      <button class="journal-arrow journal-arrow--prev" type="button" aria-label="Previous journal photo"><span aria-hidden="true">&#8592;</span></button>
+      <button class="journal-arrow journal-arrow--next" type="button" aria-label="Next journal photo"><span aria-hidden="true">&#8594;</span></button>
+      <div class="journal-gallery" aria-label="Journal photo gallery">
+        <figure class="journal-tile"><img src="3.jpg" alt="A portrait in a black hoodie" loading="lazy"><figcaption class="journal-caption">A quiet portrait from an ordinary day.</figcaption></figure>
+        <figure class="journal-tile"><img src="2.jpg" alt="A childhood portrait in a white shirt" loading="lazy"><figcaption class="journal-caption">A childhood memory worth keeping.</figcaption></figure>
+        <figure class="journal-tile"><img src="1.jpg" alt="A framed photo from early childhood" loading="lazy"><figcaption class="journal-caption">A first glimpse of the story.</figcaption></figure>
+        <figure class="journal-tile"><img src="4.jpg" alt="A meal at a restaurant" loading="lazy"><figcaption class="journal-caption">A slow meal after a full day.</figcaption></figure>
+        <figure class="journal-tile"><img src="5.jpg" alt="A portrait wearing a school lanyard" loading="lazy"><figcaption class="journal-caption">A quick portrait from a busy day.</figcaption></figure>
+        <figure class="journal-tile"><img src="6.jpg" alt="Playing an arcade game" loading="lazy"><figcaption class="journal-caption">A little play between the serious moments.</figcaption></figure>
+        <figure class="journal-tile"><img src="7.jpg" alt="A casual portrait in a white shirt" loading="lazy"><figcaption class="journal-caption">An everyday moment, just as it is.</figcaption></figure>
+        <figure class="journal-tile"><img src="8.jpg" alt="Standing by the sea" loading="lazy"><figcaption class="journal-caption">A quiet pause beside the sea.</figcaption></figure>
+        <figure class="journal-tile"><img src="9.jpg" alt="A casual portrait indoors" loading="lazy"><figcaption class="journal-caption">A simple moment at home.</figcaption></figure>
+        <figure class="journal-tile"><img src="10.jpg" alt="A dim, candid portrait" loading="lazy"><figcaption class="journal-caption">One more snapshot from the archives.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="content-section education-section" id="education">
+      <div class="education-layout">
+        <aside class="education-rail" aria-hidden="true"><i class="education-rail-star">✳</i><span>EDUCATION</span></aside>
+        <header class="education-heading">
+          <p class="education-kicker">A path shaped by learning</p>
+          <p class="education-subtitle">Milestones that made me</p>
+          <h2>Education<br><span>Background</span></h2>
+        </header>
+        <div class="education-cards">
+          <div class="education-timeline education-timeline--early" aria-label="Early education">
+          <article class="education-card education-card--early">
+            <span class="education-card-icon" aria-hidden="true">●</span>
+            <div class="education-card-main"><p class="education-card-step">Day Care</p><h3>Bulbugan Daycare Center</h3><p class="education-location">Bulbugan, Gloria Or. Mdo.</p><p class="education-years">2010 – 2011</p></div>
+            <p class="education-card-note">The first steps in my learning journey.</p>
+            <a class="education-map-label" href="https://www.google.com/maps/search/?api=1&amp;query=Bulbugan+Daycare+Center%2C+Bulbugan%2C+Gloria+Oriental+Mindoro" target="_blank" rel="noopener noreferrer" aria-label="View Bulbugan Daycare Center in Google Maps">⌖ View on Map →</a>
+          </article>
+          <article class="education-card education-card--early">
+            <span class="education-card-icon" aria-hidden="true">●</span>
+            <div class="education-card-main"><p class="education-card-step">Kindergarten</p><h3>Bulbugan Elementary School</h3><p class="education-location">Bulbugan, Gloria Or. Mdo.</p><p class="education-years">2011 – 2012</p></div>
+            <p class="education-card-note">The beginning of my learning journey.</p>
+            <a class="education-map-label" href="https://www.google.com/maps/search/?api=1&amp;query=Bulbugan+Elementary+School%2C+Bulbugan%2C+Gloria+Oriental+Mindoro" target="_blank" rel="noopener noreferrer" aria-label="View Bulbugan Elementary School in Google Maps">⌖ View on Map →</a>
+          </article>
+          <article class="education-card education-card--early">
+            <span class="education-card-icon" aria-hidden="true">◆</span>
+            <div class="education-card-main"><p class="education-card-step">Elementary School</p><h3>Bansud Central School</h3><p class="education-location">Poblacion, Bansud Or. Mdo.</p><p class="education-years">2012 – 2018</p></div>
+            <p class="education-card-note">Built my foundation in learning, friendship, and discipline.</p>
+            <a class="education-map-label" href="https://www.google.com/maps/search/?api=1&amp;query=Bansud+Central+School%2C+Poblacion%2C+Bansud%2C+Oriental+Mindoro" target="_blank" rel="noopener noreferrer" aria-label="View Bansud Central School in Google Maps">⌖ View on Map →</a>
+          </article>
+          </div>
+          <div class="education-timeline education-timeline--later" aria-label="High school and college">
+          <article class="education-card education-card--later">
+            <span class="education-card-icon" aria-hidden="true">▮</span>
+            <div class="education-card-main"><p class="education-card-step">Junior High School</p><h3>Bansud Institute Inc.</h3><p class="education-location">Poblacion, Bansud Or. Mdo.</p><p class="education-years">2018 – 2022</p></div>
+            <p class="education-card-note">Gained new perspectives, stronger values, and bigger dreams.</p>
+            <a class="education-map-label" href="https://www.google.com/maps/search/?api=1&amp;query=Bansud+Institute+Inc.%2C+Poblacion%2C+Bansud%2C+Oriental+Mindoro" target="_blank" rel="noopener noreferrer" aria-label="View Bansud Institute Inc. in Google Maps">⌖ View on Map →</a>
+          </article>
+          <article class="education-card education-card--later">
+            <span class="education-card-icon" aria-hidden="true">⚙</span>
+            <div class="education-card-main"><p class="education-card-step">Senior High School</p><h3>Bansud Institute Inc.</h3><p class="education-location">Poblacion, Bansud Or. Mdo.</p><p class="education-years">2022 – 2024</p></div>
+            <p class="education-card-note">Focused on my strand, learned new skills, and prepared for the future.</p>
+            <a class="education-map-label" href="https://www.google.com/maps/search/?api=1&amp;query=Bansud+Institute+Inc.%2C+Poblacion%2C+Bansud%2C+Oriental+Mindoro" target="_blank" rel="noopener noreferrer" aria-label="View Bansud Institute Inc. in Google Maps">⌖ View on Map →</a>
+          </article>
+          <article class="education-card education-card--later">
+            <span class="education-card-icon" aria-hidden="true">▣</span>
+            <div class="education-card-main"><p class="education-card-step">College</p><h3>Polytechnic University of the Philippines</h3><p class="education-location">Poblacion, Bansud Or. Mdo.</p><p class="education-years">2024 – Present</p></div>
+            <p class="education-card-note">Continuing my journey, turning my passion into purpose.</p>
+            <a class="education-map-label" href="https://www.google.com/maps/search/?api=1&amp;query=Polytechnic+University+of+the+Philippines%2C+Poblacion%2C+Bansud%2C+Oriental+Mindoro" target="_blank" rel="noopener noreferrer" aria-label="View Polytechnic University of the Philippines in Google Maps">⌖ View on Map →</a>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section skills-section" id="skills">
+      <div class="skills-layout">
+        <aside class="skills-rail" aria-hidden="true"><i>&#10037;</i><span>SKILLS</span></aside>
+        <header class="skills-heading">
+          <div>
+            <p class="skills-kicker">SKILLS &amp; PROGRAMMING</p>
+            <h2>SKIL<span>LS</span></h2>
+          </div>
+          <p class="skills-categories">CODE <b>/</b> DESIGN <b>/</b> BUILD</p>
+        </header>
+        <div class="skills-content">
+          <section class="skills-panel skills-overall" aria-labelledby="overall-skills-title">
+            <h3 class="skills-panel-title" id="overall-skills-title">Overall Skills <span>01 — 05</span></h3>
+            <div class="skills-bars" aria-label="Overall skill graph">
+              <div class="skill-row">
+                <div class="skill-row-heading"><span>UI/UX Design</span><span>85%</span></div>
+                <div class="skill-track" role="progressbar" aria-label="UI/UX Design proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span style="--skill-level: 85%"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-heading"><span>Web Development</span><span>80%</span></div>
+                <div class="skill-track" role="progressbar" aria-label="Web Development proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span style="--skill-level: 80%"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-heading"><span>Graphic Design</span><span>75%</span></div>
+                <div class="skill-track" role="progressbar" aria-label="Graphic Design proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span style="--skill-level: 75%"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-heading"><span>Programming</span><span>65%</span></div>
+                <div class="skill-track" role="progressbar" aria-label="Programming proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span style="--skill-level: 65%"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-heading"><span>Creative Problem Solving</span><span>70%</span></div>
+                <div class="skill-track" role="progressbar" aria-label="Creative Problem Solving proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span style="--skill-level: 70%"></span></div>
+              </div>
+            </div>
+            <p class="skills-graph-note">A snapshot of my design, development, and problem-solving skills.</p>
+          </section>
+          <section class="skills-panel skills-programming" aria-labelledby="programming-skills-title">
+            <h3 class="skills-panel-title" id="programming-skills-title">Programming Languages <span>07 LANGUAGES</span></h3>
+            <p class="skills-panel-description">Languages and web technologies I use to build and style digital experiences.</p>
+            <div class="skills-languages" aria-label="Programming languages">
+              <div class="skill-language"><svg class="skill-language-icon skill-icon-c" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21L24 3Z"/><path class="skill-icon-letter" d="M29.8 17.8a10.2 10.2 0 1 0 0 12.4l-4.1-2.8a5.3 5.3 0 1 1 0-6.8l4.1-2.8Z"/></svg><b>C</b></div>
+              <div class="skill-language"><svg class="skill-language-icon skill-icon-cpp" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21L24 3Z"/><path class="skill-icon-letter" d="M23.1 17.8a10.2 10.2 0 1 0 0 12.4L19 27.4a5.3 5.3 0 1 1 0-6.8l4.1-2.8Z"/><path class="skill-icon-accent" d="M30 19h2.2v3H35v2.2h-2.8V27H30v-2.8h-2.8V22H30v-3Zm7 0h2.2v3H42v2.2h-2.8V27H37v-2.8h-2.8V22H37v-3Z"/></svg><b>C++</b></div>
+              <div class="skill-language"><svg class="skill-language-icon skill-icon-csharp" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21L24 3Z"/><path class="skill-icon-letter" d="M25.5 17.8a10.2 10.2 0 1 0 0 12.4l-4.1-2.8a5.3 5.3 0 1 1 0-6.8l4.1-2.8Z"/><path class="skill-icon-accent" d="M31 21h2v3h2.5v2H33v3h-2v-3h-2.5v-2H31v-3Zm6-2h1.7l-1.3 9h-1.7l1.3-9Zm3 0h1.7l-1.3 9h-1.7l1.3-9Z"/></svg><b>C#</b></div>
+              <div class="skill-language"><svg class="skill-language-icon skill-icon-java" viewBox="0 0 48 48" aria-hidden="true"><path d="M19 7c5 4-5 5 1 10M28 5c5 4-5 6 1 10M35 9c4 3-4 5 0 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.4"/><path d="M12 23h25c-.8 9-5.2 13-12.5 13S12.8 32 12 23Z"/><path d="M37 25h3.2a4 4 0 0 1 0 8H36" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 39c5 2 14 2 19 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"/></svg><b>Java</b></div>
+              <div class="skill-language"><svg class="skill-language-icon skill-icon-python" viewBox="0 0 48 48" aria-hidden="true"><path d="M23 5c-8 0-8 4-8 9v5h12v2H10c-5 0-7 4-7 9s2 9 7 9h5v-7c0-4 3-7 7-7h9c4 0 7-3 7-7v-4c0-6-4-9-15-9Zm-4 5a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/><path class="skill-icon-python-gold" d="M25 43c8 0 8-4 8-9v-5H21v-2h17c5 0 7-4 7-9s-2-9-7-9h-5v7c0 4-3 7-7 7h-9c-4 0-7 3-7 7v4c0 6 4 9 15 9Zm4-5a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg><b>Python</b></div>
+              <div class="skill-language"><svg class="skill-language-icon skill-icon-html" viewBox="0 0 48 48" aria-hidden="true"><path d="m7 4 3 35 14 5 14-5 3-35H7Z"/><path class="skill-icon-letter" d="M15 12h19l-.5 5H20l.5 5h12.5l-1.4 13-7.6 2.5-7.6-2.5-.5-6h5l.3 2.5 2.8.9 2.8-.9.5-5H15.8L15 12Z"/></svg><b>HTML</b></div>
+              <div class="skill-language"><svg class="skill-language-icon skill-icon-css" viewBox="0 0 48 48" aria-hidden="true"><path d="m7 4 3 35 14 5 14-5 3-35H7Z"/><path class="skill-icon-letter" d="M15 12h19l-.5 5H20l.3 3.5h12.5l-1.4 14-7.4 2.5-7.8-2.5-.5-6h5l.3 2.5 2.8.9 2.8-.9.5-4.5H16L15 12Z"/></svg><b>CSS</b></div>
+            </div>
+            <p class="skills-programming-foot">C, C++, C#, Java, Python, HTML &amp; CSS</p>
+          </section>
+          <section class="skills-panel skills-technical" aria-labelledby="technical-skills-title">
+            <h3 class="skills-panel-title" id="technical-skills-title">Software &amp; Tools <span>07 TOOLS</span></h3>
+            <p class="skills-panel-description">Software I use for coding, database work, web development, and design.</p>
+            <div class="skills-specialties" aria-label="Software and tools">
+              <div class="skill-specialty"><span aria-hidden="true">01</span><b>Dev-C++</b></div>
+              <div class="skill-specialty"><span aria-hidden="true">02</span><b>Visual Studio Code</b></div>
+              <div class="skill-specialty"><span aria-hidden="true">03</span><b>Eclipse</b></div>
+              <div class="skill-specialty"><span aria-hidden="true">04</span><b>PyCharm</b></div>
+              <div class="skill-specialty"><span aria-hidden="true">05</span><b>MS Access</b></div>
+              <div class="skill-specialty"><span aria-hidden="true">06</span><b>XAMPP</b></div>
+              <div class="skill-specialty"><span aria-hidden="true">07</span><b>Adobe Photoshop</b></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section contact-section" id="contact">
+      <div class="contact-layout">
+        <aside class="contact-rail" aria-hidden="true"><i>&#10037;</i><span>CONTACT</span></aside>
+        <header class="contact-heading">
+          <p class="contact-kicker">LET'S CREATE SOMETHING GREAT TOGETHER</p>
+          <h2>GET <span>IN TOUCH</span></h2>
+          <p class="contact-intro">Have a project in mind, a question, or just want to say hello? I’d love to hear from you. Feel free to reach out anytime.</p>
+          <div class="contact-details">
+            <a class="contact-detail" href="mailto:leeong264@gmail.com,leecarreon0@gmail.com">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7" /></svg>
+              <span>leeong264@gmail.com / leecarreon0@gmail.com</span>
+            </a>
+            <div class="contact-detail">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h3l2 5-2.2 1.5a15 15 0 0 0 4.7 4.7L16 12l5 2v3c0 1.1-.9 2-2 2C10.7 19 5 13.3 5 6c0-1.7.9-3 2-3Z" /></svg>
+              <span><a href="tel:09660297716">09660297716</a> / <a href="tel:09984224754">09984224754</a></span>
+            </div>
+            <div class="contact-detail">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12Z" /><circle cx="12" cy="9" r="2.2" /></svg>
+              <span>Pag Asa, Bansud, Oriental Mindoro</span>
+            </div>
+          </div>
+        </header>
+        <form class="contact-form" id="contact-form">
+          <label for="contact-name">Your Name <span>*</span></label>
+          <input id="contact-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+          <label for="contact-email">Your Email <span>*</span></label>
+          <input id="contact-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+          <label for="contact-message">Your Message <span>*</span></label>
+          <textarea id="contact-message" name="message" placeholder="Tell me about your project..." required></textarea>
+          <button class="contact-submit" type="submit">Send Message <span aria-hidden="true">&#8594;</span></button>
+        </form>
+      </div>
+      <div class="contact-bottom-banner">
+        <div class="contact-banner-copy">
+          <aside class="contact-banner-rail" aria-hidden="true"><i>&#10037;</i><span></span></aside>
+          <p>LET'S WORK TOGETHER</p>
+          <h3>HAVE A PROJECT IN MIND?</h3>
+          <span class="contact-banner-subtitle">LET'S BUILD SOMETHING GREAT TOGETHER.</span>
+          <a href="mailto:leeong264@gmail.com,leecarreon0@gmail.com">GET IN TOUCH <span aria-hidden="true">&#8594;</span></a>
+        </div>
+        <div class="contact-banner-code" aria-hidden="true">
+          <div class="contact-code-window">
+            <div class="contact-code-top"><i></i><i></i><i></i><span>main.py</span></div>
+            <div class="contact-code-body">
+              <div class="contact-code-lines">
+                <p style="--line: 0"><b>01</b> <em>def</em> create():</p>
+                <p style="--line: 1"><b>02</b> &nbsp; idea = <strong>"you"</strong></p>
+                <p style="--line: 2"><b>03</b> &nbsp; design(idea)</p>
+                <p style="--line: 3"><b>04</b> &nbsp; build(idea)</p>
+                <p style="--line: 4"><b>05</b> &nbsp; <em>return</em> success</p>
+              </div>
+              <span class="contact-code-cursor"></span>
+            </div>
+          </div>
+          <span class="contact-code-float contact-code-float--left">{ }</span>
+          <span class="contact-code-float contact-code-float--right">&lt;/&gt;</span>
+        </div>
+        <div class="contact-banner-tagline" aria-hidden="true">Design<br>Build<br>Create</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#home">L</a><p>Independent by nature. Intentional by design.</p><span>© <span id="year"></span> Lee Studio</span></footer>
+
+  <script>
+    (() => {
+      const cards = [...document.querySelectorAll(".project-card")];
+      const dots = [...document.querySelectorAll(".carousel-dot")];
+      const announcement = document.querySelector("#project-announcement");
+      const navLinks = [...document.querySelectorAll(".nav-link")];
+      const cloudTransition = document.querySelector(".cloud-transition");
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let selectedIndex = 2;
+      let navigationInProgress = false;
+      let transitionPhase = "";
+      let expandFallback = 0;
+      let cleanupFallback = 0;
+
+      function finishCloudTransition() {
+        window.clearTimeout(expandFallback);
+        window.clearTimeout(cleanupFallback);
+        expandFallback = 0;
+        cleanupFallback = 0;
+        cloudTransition.classList.remove("is-expanding", "is-clearing");
+        cloudTransition.removeAttribute("data-destination");
+        transitionPhase = "";
+        navigationInProgress = false;
+      }
+
+      function clearCloud() {
+        if (transitionPhase !== "expanding") return;
+
+        window.clearTimeout(expandFallback);
+        expandFallback = 0;
+        transitionPhase = "clearing";
+        cloudTransition.classList.replace("is-expanding", "is-clearing");
+        history.pushState(null, "", `#${cloudTransition.dataset.destination}`);
+        const section = document.getElementById(cloudTransition.dataset.destination);
+        const headerOffset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        const destination = Math.max(0, section.getBoundingClientRect().top + window.scrollY - headerOffset);
+        window.scrollTo(0, destination);
+        cleanupFallback = window.setTimeout(finishCloudTransition, 1250);
+      }
+
+      function selectProject(index) {
+        selectedIndex = (index + cards.length) % cards.length;
+        cards.forEach((card, cardIndex) => {
+          let distance = cardIndex - selectedIndex;
+          if (distance > cards.length / 2) distance -= cards.length;
+          if (distance < -cards.length / 2) distance += cards.length;
+          card.dataset.slot = String(distance);
+          card.classList.toggle("is-selected", distance === 0);
+          card.classList.toggle("is-hidden", Math.abs(distance) > 2);
+          if (distance === 0) card.setAttribute("aria-current", "true");
+          else card.removeAttribute("aria-current");
+        });
+        dots.forEach((dot, dotIndex) => {
+          const active = dotIndex === selectedIndex;
+          dot.classList.toggle("is-active", active);
+          if (active) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+        });
+        const title = cards[selectedIndex].querySelector(".card-section-label")?.textContent.trim()
+          || cards[selectedIndex].dataset.section;
+        if (announcement) announcement.textContent = `${title} section`;
+      }
+
+      document.querySelector(".carousel-arrow--prev").addEventListener("click", () => selectProject(selectedIndex - 1));
+      document.querySelector(".carousel-arrow--next").addEventListener("click", () => selectProject(selectedIndex + 1));
+      cloudTransition.addEventListener("animationend", (event) => {
+        if (event.target !== cloudTransition || event.pseudoElement !== "::after") return;
+        if (event.animationName === "green-cloud-rise") clearCloud();
+        if (event.animationName === "green-cloud-clear" && transitionPhase === "clearing") finishCloudTransition();
+      });
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState !== "hidden" || !navigationInProgress) return;
+
+        if (transitionPhase === "expanding") {
+          const sectionId = cloudTransition.dataset.destination;
+          const section = document.getElementById(sectionId);
+          history.pushState(null, "", `#${sectionId}`);
+          const headerOffset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+          const destination = Math.max(0, section.getBoundingClientRect().top + window.scrollY - headerOffset);
+          window.scrollTo(0, destination);
+        }
+        finishCloudTransition();
+      });
+
+      function navigateToSection(sectionId) {
+        if (navigationInProgress) return;
+        const section = document.getElementById(sectionId);
+        if (!section) {
+          throw new Error(`Portfolio section not found: ${sectionId}`);
+        }
+
+        navigationInProgress = true;
+        if (prefersReducedMotion.matches) {
+          history.pushState(null, "", `#${sectionId}`);
+          section.scrollIntoView({ behavior: "auto", block: "start" });
+          navigationInProgress = false;
+          return;
+        }
+
+        transitionPhase = "expanding";
+        cloudTransition.dataset.destination = sectionId;
+        cloudTransition.classList.remove("is-clearing");
+        cloudTransition.classList.add("is-expanding");
+        expandFallback = window.setTimeout(clearCloud, 1380);
+        cleanupFallback = window.setTimeout(finishCloudTransition, 2650);
+      }
+
+      cards.forEach((card, index) => card.addEventListener("click", () => {
+        selectProject(index);
+        navigateToSection(card.dataset.section);
+      }));
+      dots.forEach((dot, index) => dot.addEventListener("click", () => selectProject(index)));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") selectProject(selectedIndex - 1);
+        if (event.key === "ArrowRight") selectProject(selectedIndex + 1);
+      });
+
+      const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach((link) => link.classList.toggle("is-active", link.hash === `#${entry.target.id}`));
+        });
+      }, { rootMargin: "-35% 0px -55% 0px" });
+      document.querySelectorAll("main section[id]").forEach((section) => sectionObserver.observe(section));
+
+      const contactForm = document.querySelector("#contact-form");
+      if (contactForm) {
+        contactForm.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const formData = new FormData(contactForm);
+          const name = String(formData.get("name") || "").trim();
+          const email = String(formData.get("email") || "").trim();
+          const message = String(formData.get("message") || "").trim();
+          const subject = encodeURIComponent(`Portfolio inquiry from ${name}`);
+          const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+          window.location.href = `mailto:leeong264@gmail.com,leecarreon0@gmail.com?subject=${subject}&body=${body}`;
+        });
+      }
+
+      const codeWindow = document.querySelector(".contact-code-window");
+      if (codeWindow && !prefersReducedMotion.matches) {
+        const fileName = codeWindow.querySelector(".contact-code-top span");
+        const linesHost = codeWindow.querySelector(".contact-code-lines");
+        const codeSamples = [
+          { file: "main.py", lines: ["<em>def</em> create():", "&nbsp; idea = <strong>\"you\"</strong>", "&nbsp; design(idea)", "&nbsp; build(idea)", "<em>return</em> success"] },
+          { file: "app.cpp", lines: ["#include &lt;iostream&gt;", "<em>int</em> main() {", "&nbsp; cout &lt;&lt; <strong>\"hello\"</strong>;", "&nbsp; <em>return</em> 0;", "}"] },
+          { file: "index.html", lines: ["&lt;<em>main</em>&gt;", "&nbsp; &lt;h1&gt;<strong>Hello</strong>&lt;/h1&gt;", "&nbsp; &lt;section&gt;", "&nbsp; &lt;/section&gt;", "&lt;/main&gt;"] },
+          { file: "style.css", lines: ["<em>.design</em> {", "&nbsp; color: <strong>#b58863</strong>;", "&nbsp; display: grid;", "&nbsp; gap: 1rem;", "}"] }
+        ];
+        let activeSample = 0;
+
+        window.setInterval(() => {
+          let nextSample = activeSample;
+          while (nextSample === activeSample) nextSample = Math.floor(Math.random() * codeSamples.length);
+          activeSample = nextSample;
+          const sample = codeSamples[activeSample];
+          codeWindow.classList.add("is-refreshing");
+          window.setTimeout(() => {
+            fileName.textContent = sample.file;
+            linesHost.innerHTML = sample.lines.map((line, index) => `<p style="--line: ${index}"><b>${String(index + 1).padStart(2, "0")}</b> ${line}</p>`).join("");
+            void codeWindow.offsetHeight;
+            codeWindow.classList.remove("is-refreshing");
+          }, 320);
+        }, 10000);
+      }
+
+      const journalSection = document.querySelector(".journal-section");
+      if (journalSection) {
+        journalSection.classList.add("journal-reveal-ready");
+        const journalGallery = journalSection.querySelector(".journal-gallery");
+        const journalTiles = [...journalGallery.querySelectorAll(".journal-tile")];
+        let journalCenterIndex = 2;
+        let journalCycleTimer = 0;
+
+        function positionJournalTiles() {
+          const count = journalTiles.length;
+          journalTiles.forEach((tile, index) => {
+            let offset = index - journalCenterIndex;
+            if (offset > count / 2) offset -= count;
+            if (offset < -count / 2) offset += count;
+            tile.dataset.slot = String(Math.max(-3, Math.min(3, offset)));
+          });
+        }
+
+        function advanceJournalGallery() {
+          journalCenterIndex = (journalCenterIndex + 1) % journalTiles.length;
+          positionJournalTiles();
+        }
+
+        function goToPreviousJournalPhoto() {
+          journalCenterIndex = (journalCenterIndex - 1 + journalTiles.length) % journalTiles.length;
+          positionJournalTiles();
+        }
+
+        function resetJournalGalleryTimer() {
+          if (!journalCycleTimer) return;
+          window.clearInterval(journalCycleTimer);
+          journalCycleTimer = window.setInterval(advanceJournalGallery, 3200);
+        }
+
+        journalSection.querySelector(".journal-arrow--prev").addEventListener("click", () => {
+          goToPreviousJournalPhoto();
+          resetJournalGalleryTimer();
+        });
+        journalSection.querySelector(".journal-arrow--next").addEventListener("click", () => {
+          advanceJournalGallery();
+          resetJournalGalleryTimer();
+        });
+
+        positionJournalTiles();
+
+        function startJournalGallery() {
+          if (journalCycleTimer) return;
+          journalGallery.classList.add("is-playing");
+          journalCycleTimer = window.setInterval(advanceJournalGallery, 3200);
+        }
+
+        function stopJournalGallery() {
+          window.clearInterval(journalCycleTimer);
+          journalCycleTimer = 0;
+          journalGallery.classList.remove("is-playing");
+        }
+
+        const journalObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              journalSection.classList.add("is-visible");
+              startJournalGallery();
+            } else {
+              stopJournalGallery();
+            }
+          });
+        }, { threshold: 0.18 });
+        journalObserver.observe(journalSection);
+      }
+
+      document.querySelector("#year").textContent = new Date().getFullYear();
+      selectProject(selectedIndex);
+    })();
+  </script>
+</body>
+</html>
